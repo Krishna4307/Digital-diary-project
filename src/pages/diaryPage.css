@@ -395,7 +395,7 @@ body[style*="background-color: black"] .diary-submit-btn {
   perspective: 950px;
   min-height: 290px;
   padding: 24px 16px 8px;
-  gap: px;
+  gap: 25px;
 }
 
 /* Stylish "✦ Digital Diary" header above the 3D diary */
@@ -408,7 +408,7 @@ body[style*="background-color: black"] .diary-submit-btn {
   border-radius: 9999px;
   font-size: 1.35rem;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.014em;
   color: #0d0d0d;
   background: linear-gradient(135deg, #f4f4f5 0%, #eaeaea 100%);
   border: 1px solid #e2e2e2;
