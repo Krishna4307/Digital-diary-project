@@ -1,0 +1,14 @@
+/* diaryContextComponent.css */
+:root {
+  --cg-bg-light: #ffffff;
+  --cg-sidebar-light: #f9f9f9;
+  --cg-surface-light: #f4f4f4;
+  --cg-text-light: #0d0d0d;
+  --cg-border-light: #e5e5e5;
+
+  --cg-bg-dark: #212121;
+  --cg-sidebar-dark: #171717;
+  --cg-surface-dark: #2f2f2f;
+  --cg-text-dark: #ececec;
+  --cg-border-dark: #2f2f2f;
+}
