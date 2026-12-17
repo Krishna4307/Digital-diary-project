@@ -8,7 +8,7 @@ import "./app.css"
 function App(){
   return(
     <DiaryContextPage>
-      <BrowserRouter basename="/">
+      <BrowserRouter basename="/Digital-diary-project">
         <div className="app-shell">
           <Navbar/>
           <Routes>
