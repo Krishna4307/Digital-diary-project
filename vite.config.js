@@ -5,4 +5,8 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base:"/Digital-diary-project/",
   plugins: [react()],
+  server: {
+    port: 5173,
+    strictPort: true
+  }
 })
