@@ -1,16 +1,81 @@
-# React + Vite
+Project Demo Link :- 
+    
+📔 Digital Diary
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project Overview
 
-Currently, two official plugins are available:
+  - Digital Diary is a responsive web application developed using React. It allows users to maintain their daily personal notes by creating, viewing, editing, and       deleting diary entries based on dates.
+  - The application uses browser localStorage to persist diary entries and theme preferences, so the information remains available even after refreshing the page         or reopening the browser.
+  
+  This project was developed to practice and implement core React concepts, state management, component communication, and frontend development skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Features
 
-## React Compiler
+  - Create Diary Entries: Add personal notes with content and dates.
+  - View Diary Entries: Select a date from the sidebar to view its corresponding entry.
+  - Edit Entries: Update previously created diary entries.
+  - Delete Entries: Remove unwanted diary entries.
+  - Date Validation: Prevents empty submissions and future dates.
+  - Local Storage: Automatically saves diary entries and theme preferences in the browser.
+  - Basic Login: Login functionality with predefined credentials.
+  - Light and Dark Mode: Switch between light and dark themes.
+  - Navigation: Navigate between Home and About pages.
+  - Responsive Design: Designed to adapt to different screen sizes.
+  
+🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  - React.js
+  - JavaScript (ES6+)
+  - HTML5
+  - CSS3
+  - React Router DOM
+  - React Context API
+  - Browser localStorage
+  - Gemini AI (used for styling assistance only)
+  
+📚 React Concepts Implemented
+    - Functional Components
+    - useState Hook
+    - useEffect Hook
+    - useContext Hook
+    - Context API
+    - React Router
+    - Conditional Rendering
+    - List Rendering using map()
+    - Event Handling
+    - Props and Component Communication
+    - State Management
 
-## Expanding the ESLint configuration
+💾 Data Storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- This application uses browser localStorage to store:
+- Diary entries
+- Theme preferences
+- Login details
+- The data is stored in the user's browser rather than a backend database.
+
+🔐 Login Credentials :
+
+Username: user
+Password: 12345678
+
+Note: This is a basic frontend login implementation for practice purposes, not a secure authentication system.
+
+🔮 Future Enhancements
+
+- Individual user registration and authentication.
+- Backend integration.
+- Database integration for persistent user-specific diary records.
+- Secure user data management.
+
+👨‍💻 Developer
+
+- Developed by: Ramakrishna Setti
+- LinkedIn: https://www.linkedin.com/in/krishna-setti/
+- GitHub: https://github.com/Krishna4307
+- Portfolio: https://krishna4307.github.io/My-Updated-portfolio/
+
+📝 Acknowledgement
+  - This project was developed as a frontend learning and practice project.
+  - Gemini AI was used for styling assistance, while the application logic and functionality were implemented by me.
+
